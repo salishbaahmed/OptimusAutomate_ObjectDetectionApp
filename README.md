@@ -1,6 +1,6 @@
 # OptimusAutomate_ObjectDetectionApp
 
-Object Detection App — built for the OptimusAutomate Virtual AI Internship (Task 3).
+Object Detection App — built for the OptimusAutomate Virtual AI Internship.
 
 ## Overview
 A web app that detects objects in images using **YOLOv8** (pre-trained on the COCO dataset, 80 object classes). Supports both **image upload** and **webcam capture**, and draws bounding boxes with class labels and confidence scores on the output.
